@@ -4,3 +4,6 @@
 #*.jar
 .DS_Store
 latest/*
+sprite-util/latest/sprite-util
+/image-util/latest
+/breed-util/latest
