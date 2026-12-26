@@ -3,3 +3,4 @@
 #**/Releases
 #*.jar
 .DS_Store
+latest/*
